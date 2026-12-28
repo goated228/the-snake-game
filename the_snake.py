@@ -102,6 +102,7 @@ class Snake(GameObject):
             self.last = self.positions.pop()
         else:
             self.last = None
+            self.position = new_head
 
     def draw(self):
         """Отрисовывает змейку на экране, затирая след."""
